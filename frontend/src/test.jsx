@@ -8,7 +8,7 @@ function Test() {
   const [role, setRole] = useState(""); 
   const [tenant, setTenant] = useState("");
 
-  const API = "http://localhost:4000"; 
+  const API = "https://company-role.vercel.app"; 
 
   const login = async (email, password) => {
     try {
